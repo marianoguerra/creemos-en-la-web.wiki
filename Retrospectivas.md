@@ -20,4 +20,4 @@ Brevemente describir:
 
   + Tareas, actividades, estrategias o temas que presentaron dificultades
 
-* Feedback de los alumnos
+* Feedback de asistentes
