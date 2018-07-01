@@ -1,5 +1,6 @@
 ## Subsecciones
 
+* [[Actividades]]
 * [[Retrospectivas]]
 
 ## Recursos
