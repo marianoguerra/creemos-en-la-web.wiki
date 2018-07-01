@@ -1,3 +1,6 @@
+## Subsecciones
+
+* [[Retrospectivas]]
 
 ## Recursos
 
@@ -11,6 +14,8 @@
 
 * [Manual de organización de DjangoGirls](https://organize.djangogirls.org/)
 * [Manual para tutores de DjangoGirls](https://coach.djangogirls.org/)
+* [Planificación de workshop](https://github.com/bridgefoundry/WorkshopCookbook/wiki/Workshop-Planning-Timeline)
+* [Tareas en el workshop](https://github.com/bridgefoundry/WorkshopCookbook/wiki/Workshop-tasks)
 
 #### Tecnicas
 
